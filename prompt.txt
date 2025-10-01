@@ -1,0 +1,74 @@
+Certainly! Here's a detailed prompt for designing a truck and vehicle rental/sales website with the specified features:
+
+---
+
+**Project Prompt: Design and Development of a Vehicle Rental and Sales Website**
+
+**Overview:**
+Create a responsive and user-friendly website where users can view, rent, and buy various types of vehicles including trucks, motorcycles, tractors, RVs, and other vehicles. The platform should provide a seamless browsing experience, detailed vehicle information, and easy transaction processes. The backend will be developed using PHP with a MySQL database.
+
+**Key Features:**
+
+1. **User  Interface:**
+   - Clean, modern, and intuitive design.
+   - Homepage showcasing featured vehicles and categories.
+   - Vehicle listing pages with filters (type, price range, brand, model, year, etc.).
+   - Detailed vehicle pages with images, specifications, rental/buying options, and pricing.
+   - Search functionality to quickly find vehicles.
+   - User account system for managing rentals, purchases, and profile information.
+   - Responsive design for desktop, tablet, and mobile devices.
+
+2. **Vehicle Categories:**
+   - Trucks
+   - Motorcycles
+   - Tractors
+   - RVs (Recreational Vehicles)
+   - Other vehicles (customizable categories)
+
+3. **Rental and Purchase Options:**
+   - Users can choose to rent or buy vehicles.
+   - Rental booking system with date selection and availability check.
+   - Purchase process with price display and order confirmation.
+   - Payment integration (can be placeholder for now).
+
+4. **Admin Panel:**
+   - Secure login for admin.
+   - Add, edit, and delete vehicles.
+   - Set and update vehicle prices for both rental and purchase.
+   - Upload multiple images per vehicle.
+   - Manage vehicle categories.
+   - View and manage user orders and rentals.
+
+5. **Backend:**
+   - Developed in PHP.
+   - MySQL database to store vehicle data, user information, orders, and rentals.
+   - Proper validation and security measures (e.g., input sanitization, password hashing).
+   - API endpoints for frontend-backend communication (optional).
+
+6. **Additional Features (Optional):**
+   - User reviews and ratings for vehicles.
+   - Vehicle comparison tool.
+   - Notifications or email confirmations for bookings and purchases.
+   - Admin dashboard with analytics (number of rentals, sales, popular vehicles).
+
+---
+
+**Technical Requirements:**
+
+- Frontend: HTML5, CSS3, JavaScript (optionally a framework like Bootstrap for responsiveness).
+- Backend: PHP (plain PHP if preferred).
+- Database: MySQL.
+- Hosting environment compatible with PHP and MySQL.
+- Version control with Git.
+
+---
+
+**Deliverables:**
+
+- Fully functional website with all specified features.
+- Admin panel for vehicle and order management.
+- Database schema and sample data.
+- Documentation for setup, usage, and maintenance.
+
+---
+
