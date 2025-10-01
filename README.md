@@ -76,14 +76,14 @@ A comprehensive PHP-based web application for renting and selling various types 
 3. **Database Setup**
    - Run the database setup script by visiting:
      ```
-     http://localhost/truck-site/database_setup.php
+     http://yoursite.com/database_setup.php
      ```
    - This will create all necessary tables and insert default data
 
 4. **Insert Sample Data (Optional)**
    - To populate the database with sample vehicles and users:
    ```
-   http://localhost/truck-site/sample_data.php
+   http://yoursite.com/sample_data.php
    ```
 
 5. **Configure Base URL**
